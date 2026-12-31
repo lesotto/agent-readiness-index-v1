@@ -1,0 +1,152 @@
+[
+ {
+  "domain": "autonation.com",
+  "name": "AutoNation",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "lithia.com",
+  "name": "Lithia Motors",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "driveway.com",
+  "name": "Driveway (Lithia)",
+  "owner": "Public",
+  "segment": "Online retail"
+ },
+ {
+  "domain": "penskecars.com",
+  "name": "Penske Automotive",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "group1auto.com",
+  "name": "Group 1 Automotive",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "sonicautomotive.com",
+  "name": "Sonic Automotive",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "echopark.com",
+  "name": "EchoPark (Sonic)",
+  "owner": "Public",
+  "segment": "Used-car retail"
+ },
+ {
+  "domain": "asburyauto.com",
+  "name": "Asbury Automotive",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "carmax.com",
+  "name": "CarMax",
+  "owner": "Public",
+  "segment": "Used-car retail"
+ },
+ {
+  "domain": "carvana.com",
+  "name": "Carvana",
+  "owner": "Public",
+  "segment": "Online retail"
+ },
+ {
+  "domain": "kengarff.com",
+  "name": "Ken Garff Automotive",
+  "owner": "Private",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "lhmauto.com",
+  "name": "Larry H. Miller Dealerships (Asbury)",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "hendrickcars.com",
+  "name": "Hendrick Automotive Group",
+  "owner": "Private",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "herbchambers.com",
+  "name": "Herb Chambers (Asbury)",
+  "owner": "Public",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "schomp.com",
+  "name": "Schomp Automotive",
+  "owner": "Private",
+  "segment": "Dealer group"
+ },
+ {
+  "domain": "autocanada.ca",
+  "name": "AutoCanada",
+  "owner": "Public",
+  "segment": "Dealer group (Canada)"
+ },
+ {
+  "domain": "dilawri.ca",
+  "name": "Dilawri Group",
+  "owner": "Private",
+  "segment": "Dealer group (Canada)"
+ },
+ {
+  "domain": "cars.com",
+  "name": "Cars.com",
+  "owner": "Public",
+  "segment": "Marketplace"
+ },
+ {
+  "domain": "cargurus.com",
+  "name": "CarGurus",
+  "owner": "Public",
+  "segment": "Marketplace"
+ },
+ {
+  "domain": "autotrader.com",
+  "name": "Autotrader (Cox Automotive)",
+  "owner": "Private",
+  "segment": "Marketplace"
+ },
+ {
+  "domain": "truecar.com",
+  "name": "TrueCar",
+  "owner": "Private",
+  "segment": "Marketplace"
+ },
+ {
+  "domain": "edmunds.com",
+  "name": "Edmunds (CarMax)",
+  "owner": "Public",
+  "segment": "Research and marketplace"
+ },
+ {
+  "domain": "kbb.com",
+  "name": "Kelley Blue Book (Cox Automotive)",
+  "owner": "Private",
+  "segment": "Research and marketplace"
+ },
+ {
+  "domain": "tesla.com",
+  "name": "Tesla",
+  "owner": "Public",
+  "segment": "Direct-to-consumer maker"
+ },
+ {
+  "domain": "ford.com",
+  "name": "Ford",
+  "owner": "Public",
+  "segment": "Maker site"
+ }
+]

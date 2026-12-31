@@ -1,0 +1,1800 @@
+{
+  "version": "0.1.0",
+  "scannerVersion": "0.1.0",
+  "checks": [
+    {
+      "id": "robots",
+      "layer": "discover",
+      "label": "Site access policy",
+      "test": "Look for a readable robots.txt file with agent groups.",
+      "why": "Agents can check the rules before reading.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Publish robots.txt with rules for automated readers."
+    },
+    {
+      "id": "robots_ai_rules",
+      "layer": "discover",
+      "label": "Named artificial intelligence (AI) readers",
+      "test": "Look for explicit rules naming any of 14 agent identities.",
+      "why": "A named policy distinguishes different uses.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Name the readers you allow or restrict in robots.txt."
+    },
+    {
+      "id": "reader_access",
+      "layer": "discover",
+      "label": "Reader access at the entry page",
+      "test": "Count which of six search and user assistants are allowed by robots.txt at this address, including wildcard rules.",
+      "why": "Blocking user-directed access can prevent a handoff. This is not a recommendation to permit training.",
+      "max": {
+        "default": 4,
+        "news-media": 4,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Review search and user permissions separately from training permissions."
+    },
+    {
+      "id": "sitemap",
+      "layer": "discover",
+      "label": "Site map",
+      "test": "Find a map declaration or a readable map index or page list.",
+      "why": "Agents can find pages beyond the main menu.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "List a current site map in robots.txt."
+    },
+    {
+      "id": "llms_txt",
+      "layer": "discover",
+      "label": "Guide for language models",
+      "test": "Look for a heading and useful text in /llms.txt.",
+      "why": "A guide can point readers to maintained pages.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Publish a short guide linking to the most useful public pages."
+    },
+    {
+      "id": "identity",
+      "layer": "discover",
+      "label": "Site identity",
+      "test": "Find a named organization, business or website in structured page data.",
+      "why": "Names help distinguish similarly branded sites.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Add the official name and type to your structured data."
+    },
+    {
+      "id": "same_as",
+      "layer": "discover",
+      "label": "Official profiles",
+      "test": "Check for sameAs links on an identified business or website.",
+      "why": "Profiles help match a business across services.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Connect the business record to its official profiles with sameAs."
+    },
+    {
+      "id": "title",
+      "layer": "discover",
+      "label": "Page title and summary",
+      "test": "Check for a title and a description in page metadata.",
+      "why": "An agent needs a concise way to describe this page.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Supply a unique title and a short page description."
+    },
+    {
+      "id": "og",
+      "layer": "discover",
+      "label": "Share preview",
+      "test": "Look for an Open Graph title and image.",
+      "why": "A preview gives users context before opening a link.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Set a share title and image in the page metadata."
+    },
+    {
+      "id": "canonical",
+      "layer": "discover",
+      "label": "Preferred address",
+      "test": "Look for a canonical page link.",
+      "why": "A consistent address makes references less ambiguous.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Publish the preferred address with a canonical link."
+    },
+    {
+      "id": "feed",
+      "layer": "discover",
+      "label": "Syndication feed",
+      "test": "Look for a linked Really Simple Syndication (RSS) or Atom feed.",
+      "why": "A feed can announce new items without repeated full-page reads.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Link to a public update feed from the page."
+    },
+    {
+      "id": "agent_card",
+      "layer": "discover",
+      "label": "Agent directory",
+      "test": "Look for a named Agent2Agent card with skills or a nonempty AI catalog with recognizable entries.",
+      "why": "A directory describes the services available to an assistant.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "If you operate a public agent, publish its card or catalog entry."
+    },
+    {
+      "id": "news_sitemap",
+      "layer": "discover",
+      "label": "News site map",
+      "test": "Look for news entries or a news map reference in the policy or first map.",
+      "why": "A news map helps readers locate current stories.",
+      "max": {
+        "default": 0,
+        "news-media": 2,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Publish and reference a news site map."
+    },
+    {
+      "id": "inner_link",
+      "layer": "discover",
+      "label": "Detail page route",
+      "test": "Find a same-site link matching a detail page for this category.",
+      "why": "Direct links reduce reliance on menus that require scripts.",
+      "max": {
+        "default": 2,
+        "news-media": 0,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Link directly to item or service pages in the initial page."
+    },
+    {
+      "id": "page",
+      "layer": "read",
+      "label": "Readable entry page",
+      "test": "Require a public page instead of an error or access challenge.",
+      "why": "A challenge is not evidence about the page behind it.",
+      "max": {
+        "default": 4,
+        "news-media": 4,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Review how permitted readers receive the public page."
+    },
+    {
+      "id": "server_text",
+      "layer": "read",
+      "label": "Text without scripts",
+      "test": "Count initial body words after removing scripts, styles and explicitly hidden elements. Award one point at 20, 60, 120 and 200 words.",
+      "why": "Some readers cannot run page scripts.",
+      "max": {
+        "default": 4,
+        "news-media": 4,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Include useful page text in the original response, not just after scripts run."
+    },
+    {
+      "id": "headings",
+      "layer": "read",
+      "label": "Heading structure",
+      "test": "Look for a main heading and at least one subheading.",
+      "why": "Headings separate principal content from supporting sections.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Use a main heading followed by descriptive subheadings."
+    },
+    {
+      "id": "image_alt",
+      "layer": "read",
+      "label": "Image alternatives",
+      "test": "Check the share of images with an alt attribute, including empty decorative alternatives.",
+      "why": "Text alternatives allow nonvisual use. Presence does not prove quality.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Add meaningful text for informative images and empty alternatives for decorations."
+    },
+    {
+      "id": "lang",
+      "layer": "read",
+      "label": "Language",
+      "test": "Look for a document language tag.",
+      "why": "Language guides pronunciation and translation.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Mark the language on the document root."
+    },
+    {
+      "id": "response",
+      "layer": "read",
+      "label": "Response time",
+      "test": "Check whether the entry request finished within three seconds from this scanner.",
+      "why": "Long waits can interrupt a task.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Check response times from your audience’s locations before optimizing delivery."
+    },
+    {
+      "id": "weight",
+      "layer": "read",
+      "label": "Page size",
+      "test": "Check whether the decoded entry document is at most one million bytes, excluding linked assets.",
+      "why": "Large responses consume reading budgets.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Reduce unnecessary inline scripts and duplicate data."
+    },
+    {
+      "id": "markdown",
+      "layer": "read",
+      "label": "Plain Markdown version",
+      "test": "Check a Markdown response, a declared alternative or a substantial /llms-full.txt guide.",
+      "why": "A plain copy can reduce formatting overhead.",
+      "max": {
+        "default": 1,
+        "news-media": 1,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "Offer a linked Markdown version or a maintained full-text guide."
+    },
+    {
+      "id": "detail",
+      "layer": "read",
+      "label": "Readable detail page",
+      "test": "Check for at least 20 initial words or a matching structured record on a sampled detail page.",
+      "why": "A visible link alone cannot answer detailed questions.",
+      "max": {
+        "default": 2,
+        "news-media": 2,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Provide readable detail pages and link them directly."
+    },
+    {
+      "id": "item_schema",
+      "layer": "read",
+      "label": "Main item",
+      "test": "Look for a product, article, event or service record in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 3,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a product, article, event or service record explicit in the structured record on the detail page."
+    },
+    {
+      "id": "item_name",
+      "layer": "read",
+      "label": "Item name",
+      "test": "Look for a name or headline in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 3,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a name or headline explicit in the structured record on the detail page."
+    },
+    {
+      "id": "item_detail",
+      "layer": "read",
+      "label": "Description",
+      "test": "Look for a description in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 3,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a description explicit in the structured record on the detail page."
+    },
+    {
+      "id": "item_url",
+      "layer": "read",
+      "label": "Item address",
+      "test": "Look for an address or identifier in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 3,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an address or identifier explicit in the structured record on the detail page."
+    },
+    {
+      "id": "newsarticle_schema",
+      "layer": "read",
+      "label": "News story",
+      "test": "Look for an article record, favoring NewsArticle in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an article record, favoring NewsArticle explicit in the structured record on the detail page."
+    },
+    {
+      "id": "news_byline",
+      "layer": "read",
+      "label": "Story attribution",
+      "test": "Look for author, publication date and publisher on one story in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make author, publication date and publisher on one story explicit in the structured record on the detail page."
+    },
+    {
+      "id": "paywall_markup",
+      "layer": "read",
+      "label": "Access labels",
+      "test": "Look for an access flag and, for restricted stories, a marked paid section in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an access flag and, for restricted stories, a marked paid section explicit in the structured record on the detail page."
+    },
+    {
+      "id": "story_title",
+      "layer": "read",
+      "label": "Story identification",
+      "test": "Look for a headline and image on one story in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a headline and image on one story explicit in the structured record on the detail page."
+    },
+    {
+      "id": "product_schema",
+      "layer": "read",
+      "label": "Product",
+      "test": "Look for a Product record in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 3,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a Product record explicit in the structured record on the detail page."
+    },
+    {
+      "id": "product_offer",
+      "layer": "read",
+      "label": "Priced offer",
+      "test": "Look for an offer with a price and currency in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 3,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an offer with a price and currency explicit in the structured record on the detail page."
+    },
+    {
+      "id": "gtin",
+      "layer": "read",
+      "label": "Product identifier",
+      "test": "Look for a Global Trade Item Number (GTIN) of a standard length in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 3,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a Global Trade Item Number (GTIN) of a standard length explicit in the structured record on the detail page."
+    },
+    {
+      "id": "reviews",
+      "layer": "read",
+      "label": "Product reviews",
+      "test": "Look for review or rating data in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 3,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make review or rating data explicit in the structured record on the detail page."
+    },
+    {
+      "id": "vehicle_schema",
+      "layer": "read",
+      "label": "Vehicle",
+      "test": "Look for a Vehicle or Car record in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 3,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a Vehicle or Car record explicit in the structured record on the detail page."
+    },
+    {
+      "id": "vin",
+      "layer": "read",
+      "label": "Vehicle identifier",
+      "test": "Look for a 17-character vehicle identification number (VIN) in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 3,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a 17-character vehicle identification number (VIN) explicit in the structured record on the detail page."
+    },
+    {
+      "id": "vehicle_price",
+      "layer": "read",
+      "label": "Vehicle offer",
+      "test": "Look for an offer with price and currency in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 3,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an offer with price and currency explicit in the structured record on the detail page."
+    },
+    {
+      "id": "mileage",
+      "layer": "read",
+      "label": "Mileage",
+      "test": "Look for an odometer reading in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 3,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an odometer reading explicit in the structured record on the detail page."
+    },
+    {
+      "id": "event_schema",
+      "layer": "read",
+      "label": "Event",
+      "test": "Look for an event record in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 3,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an event record explicit in the structured record on the detail page."
+    },
+    {
+      "id": "event_date",
+      "layer": "read",
+      "label": "Event time",
+      "test": "Look for a start date in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 3,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a start date explicit in the structured record on the detail page."
+    },
+    {
+      "id": "event_location",
+      "layer": "read",
+      "label": "Venue",
+      "test": "Look for a location in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 3,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a location explicit in the structured record on the detail page."
+    },
+    {
+      "id": "event_offer",
+      "layer": "read",
+      "label": "Ticket availability",
+      "test": "Look for an offer with an availability label in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 3,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make an offer with an availability label explicit in the structured record on the detail page."
+    },
+    {
+      "id": "venue_schema",
+      "layer": "read",
+      "label": "Property",
+      "test": "Look for a lodging, casino or restaurant record in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 3,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a lodging, casino or restaurant record explicit in the structured record on the detail page."
+    },
+    {
+      "id": "venue_address",
+      "layer": "read",
+      "label": "Property address",
+      "test": "Look for a street or postal address in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 3,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a street or postal address explicit in the structured record on the detail page."
+    },
+    {
+      "id": "amenities",
+      "layer": "read",
+      "label": "Amenities",
+      "test": "Look for listed amenities or cuisines in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 3,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make listed amenities or cuisines explicit in the structured record on the detail page."
+    },
+    {
+      "id": "price_range",
+      "layer": "read",
+      "label": "Price indication",
+      "test": "Look for a price range or priced offer in linked data on either page.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 3,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Make a price range or priced offer explicit in the structured record on the detail page."
+    },
+    {
+      "id": "rules",
+      "layer": "read",
+      "label": "Official rules",
+      "test": "Look for a reference to official or sweepstakes rules in page text or links.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 3
+      },
+      "categorySpecific": true,
+      "fix": "Make a reference to official or sweepstakes rules explicit in public eligibility information."
+    },
+    {
+      "id": "age",
+      "layer": "read",
+      "label": "Minimum age",
+      "test": "Look for an explicit age notice in page text or links.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 3
+      },
+      "categorySpecific": true,
+      "fix": "Make an explicit age notice explicit in public eligibility information."
+    },
+    {
+      "id": "regions",
+      "layer": "read",
+      "label": "Geographic eligibility",
+      "test": "Look for a reference to location restrictions or eligible places in page text or links.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 3
+      },
+      "categorySpecific": true,
+      "fix": "Make a reference to location restrictions or eligible places explicit in public eligibility information."
+    },
+    {
+      "id": "free_entry",
+      "layer": "read",
+      "label": "Free entry",
+      "test": "Look for a no-purchase or alternative entry notice in page text or links.",
+      "why": "Readers need this information to compare options without guessing.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 3
+      },
+      "categorySpecific": true,
+      "fix": "Make a no-purchase or alternative entry notice explicit in public eligibility information."
+    },
+    {
+      "id": "mcp",
+      "layer": "act",
+      "label": "Published tool server",
+      "test": "Look for Model Context Protocol (MCP) server links or records in public metadata.",
+      "why": "An explicit interface can guide an assistant to supported tools.",
+      "max": {
+        "default": 4,
+        "news-media": 2,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "If a tool server is available, publish its card in the AI catalog."
+    },
+    {
+      "id": "webmcp",
+      "layer": "act",
+      "label": "Browser tools",
+      "test": "Look for inline registration of Web Model Context Protocol tools or a declarative tool form.",
+      "why": "Registered actions help tools avoid guessing where to click.",
+      "max": {
+        "default": 2,
+        "news-media": 1,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Describe supported browser actions in the page, keeping sensitive steps subject to consent."
+    },
+    {
+      "id": "api_docs",
+      "layer": "act",
+      "label": "Developer instructions",
+      "test": "Look for links to application programming interface (API) documentation or OpenAPI definitions.",
+      "why": "A documented interface defines supported requests.",
+      "max": {
+        "default": 4,
+        "news-media": 2,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Link to current developer instructions or an interface description."
+    },
+    {
+      "id": "openid",
+      "layer": "act",
+      "label": "Sign-in metadata",
+      "test": "Look for public OpenID Connect metadata with an issuer and authorization address.",
+      "why": "Documented sign-in helps an assistant route account tasks to the user.",
+      "max": {
+        "default": 2,
+        "news-media": 1,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "If delegated access is supported, publish or reference the provider’s sign-in metadata."
+    },
+    {
+      "id": "search_action",
+      "layer": "act",
+      "label": "Structured search",
+      "test": "Look for a SearchAction record with a target.",
+      "why": "A defined search route can turn a question into a supported search.",
+      "max": {
+        "default": 2,
+        "news-media": 1,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "Describe the public search route and its query field."
+    },
+    {
+      "id": "forms",
+      "layer": "act",
+      "label": "Labelled inputs",
+      "test": "Count visible input fields associated with labels or accessibility names.",
+      "why": "Named controls clarify what information is needed.",
+      "max": {
+        "default": 4,
+        "news-media": 2,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Associate labels with each input, including search and sign-up fields."
+    },
+    {
+      "id": "search",
+      "layer": "act",
+      "label": "Search route",
+      "test": "Look for a search field, form, link or structured search action.",
+      "why": "A search route lets an assistant narrow choices.",
+      "max": {
+        "default": 4,
+        "news-media": 2,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "Expose a clearly identified public search route."
+    },
+    {
+      "id": "contact",
+      "layer": "act",
+      "label": "Contact route",
+      "test": "Look for evidence of “Contact route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 6,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Contact route”."
+    },
+    {
+      "id": "help",
+      "layer": "act",
+      "label": "Help route",
+      "test": "Look for evidence of “Help route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 6,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Help route”."
+    },
+    {
+      "id": "signup",
+      "layer": "act",
+      "label": "Registration route",
+      "test": "Look for evidence of “Registration route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 6,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Registration route”."
+    },
+    {
+      "id": "subscribe",
+      "layer": "act",
+      "label": "Subscription route",
+      "test": "Look for evidence of “Subscription route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Subscription route”."
+    },
+    {
+      "id": "newsletter",
+      "layer": "act",
+      "label": "Newsletter route",
+      "test": "Look for evidence of “Newsletter route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Newsletter route”."
+    },
+    {
+      "id": "syndication",
+      "layer": "act",
+      "label": "Feed or distribution route",
+      "test": "Look for evidence of “Feed or distribution route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Feed or distribution route”."
+    },
+    {
+      "id": "inventory",
+      "layer": "act",
+      "label": "Inventory search",
+      "test": "Look for evidence of “Inventory search” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 6,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Inventory search”."
+    },
+    {
+      "id": "test_drive",
+      "layer": "act",
+      "label": "Test drive or service booking",
+      "test": "Look for evidence of “Test drive or service booking” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 6,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Test drive or service booking”."
+    },
+    {
+      "id": "dealer",
+      "layer": "act",
+      "label": "Structured dealer identity",
+      "test": "Look for evidence of “Structured dealer identity” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 6,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Structured dealer identity”."
+    },
+    {
+      "id": "cart",
+      "layer": "act",
+      "label": "Add to cart",
+      "test": "Look for evidence of “Add to cart” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 6,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Add to cart”."
+    },
+    {
+      "id": "guest_checkout",
+      "layer": "act",
+      "label": "Guest checkout",
+      "test": "Look for evidence of “Guest checkout” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 6,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Guest checkout”."
+    },
+    {
+      "id": "buy",
+      "layer": "act",
+      "label": "Shop or retailer route",
+      "test": "Look for evidence of “Shop or retailer route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 6,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Shop or retailer route”."
+    },
+    {
+      "id": "tickets",
+      "layer": "act",
+      "label": "Ticket or offer link",
+      "test": "Look for evidence of “Ticket or offer link” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 6,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Ticket or offer link”."
+    },
+    {
+      "id": "calendar",
+      "layer": "act",
+      "label": "Schedule or calendar route",
+      "test": "Look for evidence of “Schedule or calendar route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 6,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Schedule or calendar route”."
+    },
+    {
+      "id": "event_booking",
+      "layer": "act",
+      "label": "Booking or purchase prompt",
+      "test": "Look for evidence of “Booking or purchase prompt” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 6,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Booking or purchase prompt”."
+    },
+    {
+      "id": "booking",
+      "layer": "act",
+      "label": "Booking route",
+      "test": "Look for evidence of “Booking route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 6,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Booking route”."
+    },
+    {
+      "id": "reservation",
+      "layer": "act",
+      "label": "Structured reservation action",
+      "test": "Look for evidence of “Structured reservation action” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 6,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Structured reservation action”."
+    },
+    {
+      "id": "rooms",
+      "layer": "act",
+      "label": "Room, dining or availability route",
+      "test": "Look for evidence of “Room, dining or availability route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 6,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Room, dining or availability route”."
+    },
+    {
+      "id": "redeem",
+      "layer": "act",
+      "label": "Redemption information",
+      "test": "Look for evidence of “Redemption information” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 6
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Redemption information”."
+    },
+    {
+      "id": "support",
+      "layer": "act",
+      "label": "Support route",
+      "test": "Look for evidence of “Support route” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 6
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Support route”."
+    },
+    {
+      "id": "responsible",
+      "layer": "act",
+      "label": "Play limits or responsible play",
+      "test": "Look for evidence of “Play limits or responsible play” in links, controls or relevant structured records.",
+      "why": "An explicit handoff can help a reader continue with the user’s consent.",
+      "max": {
+        "default": 0,
+        "news-media": 0,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 6
+      },
+      "categorySpecific": true,
+      "fix": "Where appropriate, expose a clearly labelled route or record for “Play limits or responsible play”."
+    },
+    {
+      "id": "ucp",
+      "layer": "pay",
+      "label": "Universal Commerce Protocol (UCP)",
+      "test": "Look for a versioned business profile at /.well-known/ucp.",
+      "why": "A business profile describes supported commerce capabilities.",
+      "max": {
+        "default": 2,
+        "news-media": 0,
+        "cpg": 2,
+        "car-retail": 2,
+        "events": 2,
+        "casinos-hospitality": 2,
+        "sweepstakes": 2
+      },
+      "categorySpecific": false,
+      "fix": "If supported, publish a current business profile."
+    },
+    {
+      "id": "acp",
+      "layer": "pay",
+      "label": "Agentic Commerce Protocol (ACP)",
+      "test": "Look for a protocol declaration at the proposed /.well-known/acp.json location.",
+      "why": "A declaration can guide an assistant to checkout documentation.",
+      "max": {
+        "default": 1,
+        "news-media": 0,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "If supported, document the checkout protocol and its versions."
+    },
+    {
+      "id": "ap2",
+      "layer": "pay",
+      "label": "Agent Payments Protocol (AP2)",
+      "test": "Check an agent card for a payment extension.",
+      "why": "An extension can describe how delegated payments are authorized.",
+      "max": {
+        "default": 1,
+        "news-media": 0,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "If supported, list the payment extension on your agent card."
+    },
+    {
+      "id": "x402",
+      "layer": "pay",
+      "label": "x402 payment request",
+      "test": "Look for a payment-required response with an x402 payment header.",
+      "why": "A machine-readable price can explain the next step.",
+      "max": {
+        "default": 1,
+        "news-media": 0,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "If supported, publish payment requirements on paid resources."
+    },
+    {
+      "id": "mpp",
+      "layer": "pay",
+      "label": "Machine Payments Protocol (MPP)",
+      "test": "Look for a payment-required response with a Payment authentication challenge.",
+      "why": "A challenge can describe accepted payment terms.",
+      "max": {
+        "default": 1,
+        "news-media": 0,
+        "cpg": 1,
+        "car-retail": 1,
+        "events": 1,
+        "casinos-hospitality": 1,
+        "sweepstakes": 1
+      },
+      "categorySpecific": false,
+      "fix": "If supported, describe payment options on paid resources."
+    },
+    {
+      "id": "methods",
+      "layer": "pay",
+      "label": "Accepted payments",
+      "test": "Look for paymentAccepted, acceptedPaymentMethod or paymentMethod in structured data.",
+      "why": "Readers can check whether an available payment option fits.",
+      "max": {
+        "default": 4,
+        "news-media": 0,
+        "cpg": 4,
+        "car-retail": 4,
+        "events": 4,
+        "casinos-hospitality": 4,
+        "sweepstakes": 4
+      },
+      "categorySpecific": false,
+      "fix": "State permitted payment methods in the relevant business or offer record."
+    },
+    {
+      "id": "rsl_license",
+      "layer": "pay",
+      "label": "Really Simple Licensing (RSL)",
+      "test": "Look for a License directive, a linked licensing file or an RSL document at /license.xml.",
+      "why": "A machine-readable license can state permission and price. A pointer is not a sale.",
+      "max": {
+        "default": 0,
+        "news-media": 6,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Link to a public license that spells out permitted uses and payment terms."
+    },
+    {
+      "id": "tdmrep",
+      "layer": "pay",
+      "label": "Text and Data Mining Reservation Protocol (TDMRep)",
+      "test": "Check metadata, headers and /.well-known/tdmrep.json for a reservation choice.",
+      "why": "A reservation expresses a rights decision, not permission for every use.",
+      "max": {
+        "default": 0,
+        "news-media": 4,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "State a reservation choice and link to your policy."
+    },
+    {
+      "id": "http402_paycrawl",
+      "layer": "pay",
+      "label": "Payment required",
+      "test": "Look for web response code 402 or a reader price header.",
+      "why": "A payment request can direct an agent to paid access.",
+      "max": {
+        "default": 0,
+        "news-media": 4,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "If charging for access, document a payment route and how to obtain permission."
+    },
+    {
+      "id": "tollbit",
+      "layer": "pay",
+      "label": "TollBit reference",
+      "test": "Look for a TollBit address, policy marker or response header.",
+      "why": "A provider reference can identify a possible licensing channel.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "If you use TollBit, publish a clear link to its licensing route."
+    },
+    {
+      "id": "c2pa",
+      "layer": "pay",
+      "label": "Content credentials",
+      "test": "Look for Coalition for Content Provenance and Authenticity (C2PA) references in metadata, links or headers.",
+      "why": "A reference can lead to origin information but does not verify a signature or prove use.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "If you sign content, expose a discoverable manifest reference."
+    },
+    {
+      "id": "license_terms",
+      "layer": "pay",
+      "label": "Rights and permissions",
+      "test": "Look for a public link to reuse, copyright, permissions or licensing terms.",
+      "why": "A reader needs a place to request rights.",
+      "max": {
+        "default": 0,
+        "news-media": 4,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Provide a clear link to reuse terms and a licensing contact."
+    },
+    {
+      "id": "ai_terms",
+      "layer": "pay",
+      "label": "AI usage terms",
+      "test": "Look for an AI policy link or a recognizable /ai.txt policy.",
+      "why": "Specific terms can distinguish training from answering questions.",
+      "max": {
+        "default": 0,
+        "news-media": 3,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Publish separate terms for training, retrieval and reuse."
+    },
+    {
+      "id": "noai",
+      "layer": "pay",
+      "label": "AI restriction notice",
+      "test": "Look for noai or noimageai in page directives.",
+      "why": "A notice signals a preference, not proof of enforcement.",
+      "max": {
+        "default": 0,
+        "news-media": 1,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "If restricting AI use, state the restriction in machine-readable terms."
+    },
+    {
+      "id": "rights_contact",
+      "layer": "pay",
+      "label": "Licensing handoff",
+      "test": "Look for a link to request rights, buy reprints or license content.",
+      "why": "An explicit contact or order route connects policy to a possible sale.",
+      "max": {
+        "default": 0,
+        "news-media": 2,
+        "cpg": 0,
+        "car-retail": 0,
+        "events": 0,
+        "casinos-hospitality": 0,
+        "sweepstakes": 0
+      },
+      "categorySpecific": true,
+      "fix": "Link directly to a rights request or reprints service."
+    }
+  ],
+  "weights": {
+    "default": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    },
+    "news-media": {
+      "discover": 20,
+      "read": 30,
+      "act": 20,
+      "pay": 30
+    },
+    "cpg": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    },
+    "car-retail": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    },
+    "events": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    },
+    "casinos-hospitality": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    },
+    "sweepstakes": {
+      "discover": 20,
+      "read": 30,
+      "act": 40,
+      "pay": 10
+    }
+  },
+  "twoReads": {
+    "first": "Our scanner identifies itself and requests public pages. A live scan uses only this method. A maintenance notice, repeated placeholder or verification page does not count as a readable home page.",
+    "second": "For the saved comparison, when our scanner could not read a site, we requested the public pages through a commercial artificial intelligence assistant’s page-fetching service. A successful second read is labelled. We kept the original result separately and counted each site once.",
+    "scoring": "The second service may include text produced by JavaScript and does not supply original response headers. We cannot compare text without scripts, original response time or page size. Header-only tests and checks requiring files not supplied are also excluded. A tool server reference is not a tested connection. We do not invoke tools.",
+    "notTested": "A check marked na means not tested. It adds neither points nor possible points. Divide points earned by points tested, multiply by 100 and round to the nearest whole number. Results from different reading methods are not directly comparable.",
+    "averages": "The readable average includes successful reads by either method. The all-scored average also includes partial scores from public files when the home page was refused and the second read was refused or unavailable. Sites with no score are excluded from both averages. A refusal does not establish how an approved assistant would be treated."
+  },
+  "limits": [
+    "Scores describe public signals at the time of one scan. They do not measure sales, legal compliance or what a particular assistant can do. Not every signal suits every business.",
+    "The scanner identifies itself and makes at most 15 public requests per attempt including redirects. It samples an entry page and at most one likely detail page. It never signs in, invokes tools, submits forms or pays. Unreachable entries get one later retry with a 20-second entry timeout.",
+    "The scanner reads up to 8 megabytes of each page, 512 kilobytes of robots.txt and 1 megabyte of other files. A partial response is tested on the available portion. The size check awards a point for a document of at most 1 megabyte.",
+    "The saved comparison uses one observation per site. When a repeat was refused and a usable earlier record was available, we kept its original timestamp and flagged the refusal. The first pass read up to 3 megabytes of each page and 450 kilobytes of most other files. Verification pages never count as readable.",
+    "Each category totals 100 points. A clear match earns full credit. Partial credit reflects covered fields, allowed readers or counted words; a generic Article earns two of three story points. On direct reads, missing or unverified signals earn zero.",
+    "A labelled second read uses supplied pages from a commercial assistant service. Pages may include script-generated content. Static word count, original speed and size, unavailable header tests and unsupplied file checks are not graded. The score is 100 times points earned divided by points tested, rounded to the nearest whole number. Compare different reading methods with care.",
+    "Grades: A from 90, B from 75, C from 60, D from 40, F below 40. A refusal earns partial credit only for signals still available, not page content. Unreachable and invalid pages have no score. Readable averages exclude refused homepages.",
+    "No page scripts run. Initial text is a word count, not a percentage of a rendered page. Structured records are sampled from embedded JavaScript Object Notation for Linked Data (JSON-LD), not all possible formats.",
+    "Access rules refer to the sampled entry address. Actual readers may receive different responses. Missing or unreadable policies are not evidence of permission. Open means no tested reader was denied by the observed rules.",
+    "Network intermediaries, location, timeouts, size limits, redirects and the request budget may hide signals. See each result for request outcomes. Payment markers and provider names are not proof of integration or collection.",
+    "Training restrictions do not lower reader access points. A licensing signal can communicate a restriction rather than permission. No credentials, rights or provenance claims are verified."
+  ],
+  "sources": [
+    {
+      "name": "Agent2Agent discovery",
+      "url": "https://a2a-protocol.org/latest/topics/agent-discovery/"
+    },
+    {
+      "name": "Model Context Protocol server cards",
+      "url": "https://modelcontextprotocol.io/seps/2127-mcp-server-cards"
+    },
+    {
+      "name": "Universal Commerce Protocol",
+      "url": "https://ucp.dev/2026-04-08/specification/overview/"
+    },
+    {
+      "name": "Agentic Commerce Protocol discovery proposal",
+      "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/main/rfcs/rfc.discovery.md"
+    },
+    {
+      "name": "Agent Payments Protocol",
+      "url": "https://agentpaymentsprotocol.info/specification/discovery/"
+    },
+    {
+      "name": "x402 headers",
+      "url": "https://docs.x402.org/core-concepts/http-402"
+    },
+    {
+      "name": "Machine Payments Protocol",
+      "url": "https://mpp.dev/AGENTS.md"
+    },
+    {
+      "name": "Really Simple Licensing",
+      "url": "https://rslstandard.org/rsl"
+    },
+    {
+      "name": "Text and Data Mining Reservation Protocol",
+      "url": "https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/"
+    }
+  ]
+}

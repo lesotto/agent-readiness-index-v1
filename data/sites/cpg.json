@@ -1,0 +1,218 @@
+[
+ {
+  "domain": "drinkolipop.com",
+  "name": "Olipop",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "drinkpoppi.com",
+  "name": "poppi (PepsiCo)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "liquiddeath.com",
+  "name": "Liquid Death",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "drinkag1.com",
+  "name": "AG1 (formerly Athletic Greens)",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "magicspoon.com",
+  "name": "Magic Spoon",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "harrys.com",
+  "name": "Harry's (Mammoth Brands)",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "dollarshaveclub.com",
+  "name": "Dollar Shave Club (Nexus Capital 65%, Unilever 35%)",
+  "owner": "PE-backed",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "nativecos.com",
+  "name": "Native (Procter & Gamble)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "drsquatch.com",
+  "name": "Dr. Squatch (Unilever)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "hellobello.com",
+  "name": "Hello Bello (Hildred Capital / Hyland's)",
+  "owner": "PE-backed",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "honest.com",
+  "name": "The Honest Company",
+  "owner": "Public",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "grove.co",
+  "name": "Grove Collaborative",
+  "owner": "Public",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "blueland.com",
+  "name": "Blueland",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "chobani.com",
+  "name": "Chobani",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "rxbar.com",
+  "name": "RXBAR (Mars, via Kellanova)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "kindsnacks.com",
+  "name": "KIND (Mars)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "glossier.com",
+  "name": "Glossier",
+  "owner": "VC / growth-equity backed (private)",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "theordinary.com",
+  "name": "The Ordinary (DECIEM, Estée Lauder)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "elfcosmetics.com",
+  "name": "e.l.f. Beauty",
+  "owner": "Public",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "walmart.com",
+  "name": "Walmart",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "amazon.com",
+  "name": "Amazon",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "target.com",
+  "name": "Target",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "instacart.com",
+  "name": "Instacart (Maplebear)",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "kroger.com",
+  "name": "Kroger",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "costco.com",
+  "name": "Costco",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "chewy.com",
+  "name": "Chewy",
+  "owner": "Public",
+  "segment": "Retailer"
+ },
+ {
+  "domain": "nespresso.com",
+  "name": "Nespresso (Nestlé)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "gillette.com",
+  "name": "Gillette (Procter & Gamble)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "pggoodeveryday.com",
+  "name": "P&G Good Everyday (Procter & Gamble)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "hersheyland.com",
+  "name": "The Hershey Company",
+  "owner": "Public",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "colgate.com",
+  "name": "Colgate-Palmolive",
+  "owner": "Public",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "dove.com",
+  "name": "Dove (Unilever)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ },
+ {
+  "domain": "benjerry.com",
+  "name": "Ben & Jerry's (The Magnum Ice Cream Company)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "tide.com",
+  "name": "Tide (Procter & Gamble)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Household & baby"
+ },
+ {
+  "domain": "pantryshop.com",
+  "name": "PantryShop (PepsiCo)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Food & beverage"
+ },
+ {
+  "domain": "olaplex.com",
+  "name": "Olaplex (Henkel since Jul 2026; formerly Advent-controlled)",
+  "owner": "Big-CPG subsidiary",
+  "segment": "Beauty & personal care"
+ }
+]

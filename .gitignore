@@ -1,0 +1,13 @@
+node_modules/
+web/node_modules/
+web/.devroot/
+
+# private working context, never commit or bundle
+data/_context/
+node_modules/
+
+data/_cache/
+site/
+server/.env
+.env
+work_news/

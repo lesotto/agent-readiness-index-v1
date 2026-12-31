@@ -1,0 +1,134 @@
+[
+ {
+  "domain": "ticketmaster.com",
+  "name": "Ticketmaster (Live Nation)",
+  "owner": "Public",
+  "segment": "Primary ticketing"
+ },
+ {
+  "domain": "livenation.com",
+  "name": "Live Nation",
+  "owner": "Public",
+  "segment": "Promoter"
+ },
+ {
+  "domain": "axs.com",
+  "name": "AXS (AEG)",
+  "owner": "Private",
+  "segment": "Primary ticketing"
+ },
+ {
+  "domain": "seatgeek.com",
+  "name": "SeatGeek",
+  "owner": "Private",
+  "segment": "Ticket marketplace"
+ },
+ {
+  "domain": "stubhub.com",
+  "name": "StubHub",
+  "owner": "Public",
+  "segment": "Ticket marketplace"
+ },
+ {
+  "domain": "vividseats.com",
+  "name": "Vivid Seats",
+  "owner": "Public",
+  "segment": "Ticket marketplace"
+ },
+ {
+  "domain": "tickpick.com",
+  "name": "TickPick",
+  "owner": "Private",
+  "segment": "Ticket marketplace"
+ },
+ {
+  "domain": "gametime.co",
+  "name": "Gametime",
+  "owner": "Private",
+  "segment": "Ticket marketplace"
+ },
+ {
+  "domain": "eventbrite.com",
+  "name": "Eventbrite",
+  "owner": "Private",
+  "segment": "Self-serve ticketing"
+ },
+ {
+  "domain": "dice.fm",
+  "name": "DICE",
+  "owner": "Private",
+  "segment": "Primary ticketing"
+ },
+ {
+  "domain": "lu.ma",
+  "name": "Luma",
+  "owner": "Private",
+  "segment": "Self-serve ticketing"
+ },
+ {
+  "domain": "meetup.com",
+  "name": "Meetup",
+  "owner": "Private",
+  "segment": "Community events"
+ },
+ {
+  "domain": "bandsintown.com",
+  "name": "Bandsintown",
+  "owner": "Private",
+  "segment": "Discovery"
+ },
+ {
+  "domain": "cvent.com",
+  "name": "Cvent",
+  "owner": "Private",
+  "segment": "Business events platform"
+ },
+ {
+  "domain": "msg.com",
+  "name": "Madison Square Garden",
+  "owner": "Public",
+  "segment": "Venue"
+ },
+ {
+  "domain": "thesphere.com",
+  "name": "Sphere",
+  "owner": "Public",
+  "segment": "Venue"
+ },
+ {
+  "domain": "redrocksonline.com",
+  "name": "Red Rocks Amphitheatre",
+  "owner": "City of Denver",
+  "segment": "Venue"
+ },
+ {
+  "domain": "t-mobilearena.com",
+  "name": "T-Mobile Arena",
+  "owner": "MGM / AEG",
+  "segment": "Venue"
+ },
+ {
+  "domain": "ces.tech",
+  "name": "CES",
+  "owner": "Consumer Technology Association",
+  "segment": "Trade show"
+ },
+ {
+  "domain": "sxsw.com",
+  "name": "SXSW",
+  "owner": "Penske Media / SXSW",
+  "segment": "Festival and conference"
+ },
+ {
+  "domain": "nfl.com",
+  "name": "NFL",
+  "owner": "League",
+  "segment": "Sports league"
+ },
+ {
+  "domain": "nba.com",
+  "name": "NBA",
+  "owner": "League",
+  "segment": "Sports league"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "domain": "dailymail.co.uk",
+  "name": "Daily Mail / MailOnline",
+  "owner": "DMGT",
+  "segment": "National news (UK/US)"
+ },
+ {
+  "domain": "metro.co.uk",
+  "name": "Metro",
+  "owner": "DMGT",
+  "segment": "National news (UK)"
+ },
+ {
+  "domain": "inews.co.uk",
+  "name": "The i Paper",
+  "owner": "DMGT",
+  "segment": "National news (UK)"
+ },
+ {
+  "domain": "newscientist.com",
+  "name": "New Scientist",
+  "owner": "DMGT",
+  "segment": "Magazine"
+ },
+ {
+  "domain": "nytimes.com",
+  "name": "The New York Times",
+  "owner": "The New York Times Company",
+  "segment": "National news (US)"
+ },
+ {
+  "domain": "wsj.com",
+  "name": "The Wall Street Journal",
+  "owner": "News Corp",
+  "segment": "Business news"
+ },
+ {
+  "domain": "washingtonpost.com",
+  "name": "The Washington Post",
+  "owner": "Nash Holdings",
+  "segment": "National news (US)"
+ },
+ {
+  "domain": "theguardian.com",
+  "name": "The Guardian",
+  "owner": "Guardian Media Group",
+  "segment": "National news (UK/US)"
+ },
+ {
+  "domain": "ft.com",
+  "name": "Financial Times",
+  "owner": "Nikkei",
+  "segment": "Business news"
+ },
+ {
+  "domain": "reuters.com",
+  "name": "Reuters",
+  "owner": "Thomson Reuters",
+  "segment": "News agency"
+ },
+ {
+  "domain": "apnews.com",
+  "name": "Associated Press",
+  "owner": "AP (cooperative)",
+  "segment": "News agency"
+ },
+ {
+  "domain": "bloomberg.com",
+  "name": "Bloomberg",
+  "owner": "Bloomberg L.P.",
+  "segment": "Business news"
+ },
+ {
+  "domain": "usatoday.com",
+  "name": "USA Today",
+  "owner": "USA Today Co. (Gannett)",
+  "segment": "National news (US)"
+ },
+ {
+  "domain": "nypost.com",
+  "name": "New York Post",
+  "owner": "News Corp",
+  "segment": "National news (US)"
+ },
+ {
+  "domain": "theatlantic.com",
+  "name": "The Atlantic",
+  "owner": "Emerson Collective",
+  "segment": "Magazine"
+ },
+ {
+  "domain": "axios.com",
+  "name": "Axios",
+  "owner": "Cox Enterprises",
+  "segment": "Digital news"
+ },
+ {
+  "domain": "politico.com",
+  "name": "Politico",
+  "owner": "Axel Springer",
+  "segment": "Digital news"
+ },
+ {
+  "domain": "cnn.com",
+  "name": "CNN",
+  "owner": "Warner Bros. Discovery",
+  "segment": "Broadcast news"
+ },
+ {
+  "domain": "bbc.com",
+  "name": "BBC",
+  "owner": "BBC",
+  "segment": "Broadcast news"
+ },
+ {
+  "domain": "telegraph.co.uk",
+  "name": "The Telegraph",
+  "owner": "Telegraph Media Group",
+  "segment": "National news (UK)"
+ },
+ {
+  "domain": "coloradosun.com",
+  "name": "The Colorado Sun",
+  "owner": "Nonprofit",
+  "segment": "Local news"
+ },
+ {
+  "domain": "denverpost.com",
+  "name": "The Denver Post",
+  "owner": "MediaNews Group",
+  "segment": "Local news"
+ },
+ {
+  "domain": "sltrib.com",
+  "name": "The Salt Lake Tribune",
+  "owner": "Nonprofit",
+  "segment": "Local news"
+ },
+ {
+  "domain": "reviewjournal.com",
+  "name": "Las Vegas Review-Journal",
+  "owner": "News+Media Capital Group",
+  "segment": "Local news"
+ },
+ {
+  "domain": "theglobeandmail.com",
+  "name": "The Globe and Mail",
+  "owner": "The Woodbridge Company",
+  "segment": "National news (Canada)"
+ }
+]

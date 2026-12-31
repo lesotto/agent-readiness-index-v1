@@ -1,0 +1,152 @@
+[
+ {
+  "domain": "southpointcasino.com",
+  "name": "South Point Hotel Casino",
+  "owner": "Private",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "mgmresorts.com",
+  "name": "MGM Resorts",
+  "owner": "Public",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "caesars.com",
+  "name": "Caesars Entertainment",
+  "owner": "Public",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "wynnlasvegas.com",
+  "name": "Wynn Las Vegas",
+  "owner": "Public",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "venetianlasvegas.com",
+  "name": "The Venetian Resort",
+  "owner": "Private",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "stationcasinos.com",
+  "name": "Station Casinos (Red Rock Resorts)",
+  "owner": "Public",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "boydgaming.com",
+  "name": "Boyd Gaming",
+  "owner": "Public",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "goldennugget.com",
+  "name": "Golden Nugget",
+  "owner": "Private",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "resortsworldlasvegas.com",
+  "name": "Resorts World Las Vegas",
+  "owner": "Genting",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "fontainebleaulasvegas.com",
+  "name": "Fontainebleau Las Vegas",
+  "owner": "Private",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "hardrock.com",
+  "name": "Hard Rock",
+  "owner": "Seminole Tribe of Florida",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "mohegansun.com",
+  "name": "Mohegan Sun",
+  "owner": "Mohegan Tribe",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "foxwoods.com",
+  "name": "Foxwoods Resort Casino",
+  "owner": "Mashantucket Pequot Tribal Nation",
+  "segment": "Casino resort"
+ },
+ {
+  "domain": "marriott.com",
+  "name": "Marriott",
+  "owner": "Public",
+  "segment": "Hotel group"
+ },
+ {
+  "domain": "hilton.com",
+  "name": "Hilton",
+  "owner": "Public",
+  "segment": "Hotel group"
+ },
+ {
+  "domain": "hyatt.com",
+  "name": "Hyatt",
+  "owner": "Public",
+  "segment": "Hotel group"
+ },
+ {
+  "domain": "ihg.com",
+  "name": "IHG",
+  "owner": "Public",
+  "segment": "Hotel group"
+ },
+ {
+  "domain": "wyndhamhotels.com",
+  "name": "Wyndham",
+  "owner": "Public",
+  "segment": "Hotel group"
+ },
+ {
+  "domain": "booking.com",
+  "name": "Booking.com",
+  "owner": "Public",
+  "segment": "Online travel agency"
+ },
+ {
+  "domain": "expedia.com",
+  "name": "Expedia",
+  "owner": "Public",
+  "segment": "Online travel agency"
+ },
+ {
+  "domain": "airbnb.com",
+  "name": "Airbnb",
+  "owner": "Public",
+  "segment": "Short-term rental"
+ },
+ {
+  "domain": "opentable.com",
+  "name": "OpenTable (Booking Holdings)",
+  "owner": "Public",
+  "segment": "Restaurant booking"
+ },
+ {
+  "domain": "draftkings.com",
+  "name": "DraftKings",
+  "owner": "Public",
+  "segment": "Online betting"
+ },
+ {
+  "domain": "fanduel.com",
+  "name": "FanDuel (Flutter)",
+  "owner": "Public",
+  "segment": "Online betting"
+ },
+ {
+  "domain": "betmgm.com",
+  "name": "BetMGM",
+  "owner": "Joint venture",
+  "segment": "Online betting"
+ }
+]
